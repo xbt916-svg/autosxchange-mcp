@@ -27,7 +27,7 @@ jobs:
         run: mcp-publisher login github-oidc
       - name: Deprecate legacy io.github.xbt916-svg/autosxchange-mcp duplicate
         run: |
-          mcp-publisher status \
+          echo y | mcp-publisher status \
             --status deprecated \
             --all-versions \
             --message "Superseded by verified domain entry com.autos-xchange/autosxchange-mcp (https://autos-xchange.com/api/mcp)" \
