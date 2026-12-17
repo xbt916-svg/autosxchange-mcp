@@ -1,24 +1,34 @@
-name: Publish to Official MCP Registry
+name: Official MCP Registry Maintenance
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths: ['server.json']
+    inputs:
+      action:
+        description: 'Registry action to run'
+        required: true
+        default: 'deprecate-github-duplicate'
+        type: choice
+        options:
+          - deprecate-github-duplicate
 
 permissions:
   id-token: write
   contents: read
 
 jobs:
-  publish:
+  deprecate:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - name: Install mcp-publisher
         run: |
-          curl -L "https://github.com/modelcontextprotocol/registry/releases/latest/download/mcp-publisher_linux_amd64.tar.gz" | tar xz mcp-publisher
+          curl -fsSL "https://github.com/modelcontextprotocol/registry/releases/latest/download/mcp-publisher_linux_amd64.tar.gz" | tar xz mcp-publisher
           sudo mv mcp-publisher /usr/local/bin/
       - name: Authenticate via GitHub OIDC
         run: mcp-publisher login github-oidc
-      - name: Publish server.json to Official MCP Registry
-        run: mcp-publisher publish
+      - name: Deprecate legacy io.github.xbt916-svg/autosxchange-mcp duplicate
+        run: |
+          mcp-publisher status \
+            --status deprecated \
+            --all-versions \
+            --message "Superseded by verified domain entry com.autos-xchange/autosxchange-mcp (https://autos-xchange.com/api/mcp)" \
+            io.github.xbt916-svg/autosxchange-mcp
