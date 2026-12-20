@@ -2,7 +2,8 @@
 
 [![Official MCP Registry](https://img.shields.io/badge/Official%20MCP%20Registry-com.autos--xchange%2Fautosxchange--mcp-0b0b0c)](https://registry.modelcontextprotocol.io/v0.1/servers/com.autos-xchange%2Fautosxchange-mcp/versions/latest)
 [![Glama Connector](https://img.shields.io/badge/Glama-AutosXchange%20MCP-0b0b0c)](https://glama.ai/mcp/connectors/com.autos-xchange/autosxchange-mcp)
-[![MCP Marketplace](https://img.shields.io/badge/MCP%20Marketplace-Listed-0b0b0c)](https://mcp-marketplace.io/server/io-github-xbt916-svg-autosxchange-mcp)
+[![MCP Marketplace](https://img.shields.io/badge/MCP%20Marketplace-Listed-0b0b0c)](https://mcp-marketplace.io/server/com-autos-xchange-autosxchange-mcp)
+[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/xbt916-svg/autosxchange-mcp)
 [![License: MIT](https://img.shields.io/badge/License-MIT-0b0b0c)](./LICENSE)
 
 Live automotive and motorcycle marketplace intelligence for AI assistants and autonomous agents across the **United States**, **United Kingdom (`market: "GB"`)**, and **France (`market: "FR"`)**:
@@ -24,6 +25,7 @@ Live automotive and motorcycle marketplace intelligence for AI assistants and au
 | **A2A Endpoint (JSON-RPC 2.0 / REST)** | `https://autos-xchange.com/api/a2a` |
 | **Root A2A Agent Card** | `https://autos-xchange.com/.well-known/agent-card.json` |
 | **OpenAPI 3.1 Documentation** | `https://autos-xchange.com/api/docs` |
+| **Monthly Market Intel Reports (CC BY 4.0)** | `https://autos-xchange.com/market/reports` (UK: `/uk/market/reports` · FR: `/fr/marche/rapports`) |
 | **Developer Portal & Commercial Keys** | `https://autos-xchange.com/developers` (UK: `/uk/developers` · FR: `/fr/developpeurs`) |
 
 ---
